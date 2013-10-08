@@ -1,0 +1,1 @@
+微博@developerWorks上看到的[Python学习资源链接](https://github.com/kirang89/pycrumbs)，就在github上面，值得收藏一下。
