@@ -1,0 +1,2 @@
+[PixiJS](https://github.com/pixijs/pixi.js) — The HTML5 Creation Engine
+The aim of this project is to provide a fast lightweight 2D library that works across all devices. The PixiJS renderer allows everyone to enjoy the power of hardware acceleration without prior knowledge of WebGL. Also, it's fast. Really fast.
