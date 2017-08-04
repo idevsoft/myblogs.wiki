@@ -5,3 +5,5 @@
 [Netty](https://github.com/netty/netty), Netty is an asynchronous event-driven network application framework for rapid development of maintainable high performance protocol servers & clients.
 
 [前端技能汇总](https://github.com/JacksonTian/fks), Frontend Knowledge Structure http://html5ify.com/fks/
+
+[Mega Project List](https://github.com/karan/Projects), A list of practical projects that anyone can solve in any programming language (See solutions). These projects are divided in multiple categories, and each category has its own folder.（多语言开发训练项目）
