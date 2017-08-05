@@ -26,4 +26,4 @@
 
 [Mega Project List](https://github.com/karan/Projects), A list of practical projects that anyone can solve in any programming language (See solutions). These projects are divided in multiple categories, and each category has its own folder.（多语言开发训练项目）
 
-[FlatBuffers](https://github.com/google/flatbuffers), Memory Efficient Serialization Library http://google.github.io/flatbuffers/. Something like [protobuf](https://github.com/google/protobuf) ?
+[FlatBuffers](https://github.com/google/flatbuffers), Memory Efficient Serialization Library. Something like [protobuf](https://github.com/google/protobuf) ?
