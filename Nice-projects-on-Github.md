@@ -29,3 +29,5 @@
 [Dropwizard](https://github.com/dropwizard/dropwizard), A damn simple library for building production-ready RESTful web services. http://www.dropwizard.io
 
 [FlatBuffers](https://github.com/google/flatbuffers), Memory Efficient Serialization Library. Something like [protobuf](https://github.com/google/protobuf) ?
+
+[Rootbeer](https://github.com/pcpratts/rootbeer1), The Rootbeer GPU Compiler lets you use GPUs from within Java. It is different than other Java/GPU solutions in that it is tailored for advanced usage to get the best raw performance.
