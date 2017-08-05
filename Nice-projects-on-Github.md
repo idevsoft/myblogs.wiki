@@ -2,6 +2,8 @@
 
 [Framework7](https://github.com/nolimits4web/Framework7), Full Featured Mobile HTML Framework For Building iOS & Android Apps.
 
+[Phaser](https://github.com/photonstorm/phaser) is a fun, free and fast 2D game framework for making HTML5 games for desktop and mobile web browsers, supporting Canvas and WebGL rendering. http://phaser.io
+
 [PixiJS](https://github.com/pixijs/pixi.js), The HTML5 Creation Engine. The aim of this project is to provide a fast lightweight 2D library that works across all devices. The PixiJS renderer allows everyone to enjoy the power of hardware acceleration without prior knowledge of WebGL. Also, it's fast. Really fast.
 
 [Raphaël](https://github.com/DmitryBaranovskiy/raphael), Cross-browser vector graphics the easy way.
