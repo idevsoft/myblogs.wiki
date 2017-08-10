@@ -31,3 +31,6 @@
 [FlatBuffers](https://github.com/google/flatbuffers), Memory Efficient Serialization Library. Something like [protobuf](https://github.com/google/protobuf) ?
 
 [Rootbeer](https://github.com/pcpratts/rootbeer1), The Rootbeer GPU Compiler lets you use GPUs from within Java. It is different than other Java/GPU solutions in that it is tailored for advanced usage to get the best raw performance.
+
+## Awesome Lists
+[Awesome Hacking](https://github.com/Hack-with-Github/Awesome-Hacking), A collection of various awesome lists for hackers, pentesters and security researchers 
