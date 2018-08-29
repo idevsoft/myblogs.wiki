@@ -12,6 +12,8 @@
 
 [前端技能汇总](https://github.com/JacksonTian/fks), Frontend Knowledge Structure http://html5ify.com/fks/
 
+[Zeu.js](https://github.com/shzlw/zeu), A JavaScript library for real-time visualization 
+
 ## Internet & Network - 网络应用
 
 [Netty](https://github.com/netty/netty), Netty is an asynchronous event-driven network application framework for rapid development of maintainable high performance protocol servers & clients.
