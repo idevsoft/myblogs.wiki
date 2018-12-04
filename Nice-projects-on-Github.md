@@ -37,6 +37,6 @@
 ## Awesome Lists
 [Awesome Hacking](https://github.com/Hack-with-Github/Awesome-Hacking), A collection of various awesome lists for hackers, pentesters and security researchers 
 
-## Learnig Resources
+## Learning Resources
 [Computer Science Note](https://github.com/CyC2018/CS-Notes), CS学习笔记整理，中文版。
 
