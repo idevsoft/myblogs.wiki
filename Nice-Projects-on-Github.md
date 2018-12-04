@@ -40,4 +40,4 @@
 ## Learning Resources
 [Computer Science Learning Notes](https://github.com/CyC2018/CS-Notes), CS学习笔记整理，中文版。
 
-[Python Learning Resource](https://github.com/kirang89/pycrumbs)
+[Python Learning Resource](https://github.com/kirang89/pycrumbs), Bits and bytes of Python from the Internet.
