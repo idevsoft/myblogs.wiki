@@ -39,4 +39,4 @@
 
 ## Learning Resources
 [Computer Science Learning Notes](https://github.com/CyC2018/CS-Notes), CS学习笔记整理，中文版。
-
+[Python学习资源链接](https://github.com/kirang89/pycrumbs)
